@@ -1,0 +1,11 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+
+# Backend
+backend/uploads/
+backend/bin/
+
+# OS
+.DS_Store

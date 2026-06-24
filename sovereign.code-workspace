@@ -1,0 +1,23 @@
+{
+  "folders": [
+    {
+      "name": "🚀 BACKEND",
+      "path": "backend"
+    },
+    {
+      "name": "🎨 FRONTEND",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "[go]": {
+      "editor.defaultFormatter": "golang.go",
+      "editor.formatOnSave": true,
+      "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit"
+      }
+    }
+  }
+}
